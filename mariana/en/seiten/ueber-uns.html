@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BMV Corporation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Momo+Trust+Sans:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Внутрішні гарантовані стилі, які не зіб'ються жодними зовнішніми файлами -->
+    <style>
+        :root {
+            --haupt-farbe: #22577A;
+            --zweit-farbe: #57CC99;
+            --hintergrund-farbe: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--hintergrund-farbe);
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* Навігація */
+        header nav.main-navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: baseline;
+            gap: 15px;
+        }
+
+        .corp-prefix {
+            font-size: 14px;
+            text-transform: uppercase;
+            color: #64748b;
+            letter-spacing: 1px;
+        }
+
+        .brand-name {
+            font-size: 32px;
+            font-weight: 900;
+            color: #00E676;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .main-navbar ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .main-navbar a {
+            text-decoration: none;
+            color: #334155;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .main-navbar a:hover {
+            color: var(--zweit-farbe);
+        }
+
+        #logo {
+            height: 45px;
+            width: auto;
+        }
+
+        /* Преміальний Герой-банер */
+        .hero-banner {
+            background: linear-gradient(135deg, #0d1b2a 0%, var(--haupt-farbe) 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero-banner h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .hero-banner p {
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: 0 auto;
+            color: #cbd5e1;
+        }
+
+        /* Основний контент */
+        main {
+            padding: 4rem 5%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .about-section-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            background: #ffffff;
+            padding: 4rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            margin-bottom: 4rem;
+        }
+
+        .about-section-grid h2 {
+            font-size: 2.2rem;
+            color: var(--haupt-farbe);
+            margin-bottom: 1.5rem;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .about-section-grid p {
+            font-size: 1.05rem;
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        .about-section-grid img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 12px;
+        }
+
+        /* Секція цінностей (Картки) */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--haupt-farbe);
+            margin-bottom: 3rem;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-bottom: 5rem;
+        }
+
+        .value-card {
+            background: #ffffff;
+            padding: 35px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+            border-top: 5px solid var(--zweit-farbe);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(34, 87, 122, 0.1);
+        }
+
+        .value-card h3 {
+            color: var(--haupt-farbe);
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .value-card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Підхід (Кроки) */
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 4rem;
+        }
+
+        .approach-card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+            position: relative;
+            border-left: 5px solid var(--haupt-farbe);
+        }
+
+        .approach-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: rgba(87, 204, 153, 0.2);
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .approach-card h3 {
+            color: var(--haupt-farbe);
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            font-family: 'Momo Trust Sans', sans-serif;
+        }
+
+        .approach-card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Футер */
+        footer {
+            background: var(--haupt-farbe);
+            color: white;
+            padding: 3rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 4rem;
+        }
+
+        .footer-navbar ul {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        .footer-navbar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-navbar a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .about-section-grid {
+                grid-template-columns: 1fr;
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="main-navbar">
+            <!-- Блок із логотипом-картинкою та текстом -->
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <!-- Шлях до вашого логотипу (перевірте, чи правильний шлях до папки з картинками) -->
+                <img src="../../bilder/logo.png" style="height: 60px; width: auto;" />
+
+                <div class="logo-area">
+                    <span class="corp-prefix">Corporation</span>
+                    <span class="brand-name">BMV</span>
+                </div>
+            </div>
+            <div>
+                <ul class="language-switch">
+                    <li><a href="ueber-uns.html">🇺🇸</a></li>
+                    <li><a href="../../ukr/seiten/ueber-uns.html">🇺🇦</a></li>
+                    <li><a href="../../de/seiten/ueber-uns.html">🇦🇹</a></li>
+                </ul>
+
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="ueber-uns.html" style="color: var(--zweit-farbe);">About Us</a></li>
+                    <li><a href="kontakt.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero-banner">
+        <h1>Innovations for a Sustainable Future</h1>
+        <p>We transform traditional industries into a higt-tech circular ecosystem.</p>
+    </div>
+
+    <main>
+        <!-- Про нас -->
+        <section class="about-section-grid">
+            <div>
+                <h2>Circular Ecosystem</h2>
+                <p>
+                    Our goal is to transform traditional agricultural and industrial processes into a closed-loop system
+                    where waste becomes a source of clean energy, purified water, and highly effective organic
+                    fertilizers. We combine cutting-edge green technologies to ensure energy independence and
+                    environmental sustainability. .
+                </p>
+            </div>
+            <div style="text-align: center;">
+                <img src="./bilder/bild1.svg" alt="GreenTech Illustration" onerror="this.style.display='none'">
+            </div>
+        </section>
+
+        <!-- Наші ключові цінності -->
+        <h2 class="section-title">Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <h3>Circularity</h3>
+                <p>Zero Waste. Every byproduct of one production process is a valuable resource for another.</p>
+            </div>
+            <div class="value-card">
+                <h3>Environmental Responsibility</h3>
+                <p>Real reduction of the carbon footprint (CO₂), restoration of soil fertility, and protection of water
+                    resouces.
+                </p>
+            </div>
+            <div class="value-card">
+                <h3>Technological Efficiency</h3>
+                <p>Implementation of innovative solutions for advanced water recycling and achieving maximum
+                    biogeneration.
+                </p>
+            </div>
+            <div class="value-card">
+                <h3>Investment Transparency </h3>
+                <p>Creation of reliable and transparent cooperation mechanisms for efficient capital attraction into
+                    green technologies.</p>
+            </div>
+        </div>
+
+        <!-- Наш підхід -->
+        <h2 class="section-title">Our Approach: From Idea to Scaling</h2>
+        <div class="approach-grid">
+            <div class="approach-card">
+                <div class="approach-number">01</div>
+                <h3>Analytics & Engineering</h3>
+                <p>Indepth market analysis, selection of the best available technologies , and development of a
+                    sustainable business model.
+                </p>
+            </div>
+            <div class="approach-card">
+                <div class="approach-number">02</div>
+                <h3>Pilot Facility</h3>
+                <p>Development and launch of the first test module that proves the viability and profitability of the
+                    system in practice.</p>
+            </div>
+            <div class="approach-card">
+                <div class="approach-number">03</div>
+                <h3>Scaling</h3>
+                <p>Standardized rollout of a network of agro-energy hubs in close partnerschip with leading agricultural
+                    holdings and investors.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BMV Corporation. All rights reserved.</p>
+        <nav class="footer-navbar">
+            <ul>
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="#">Datenschutz</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>

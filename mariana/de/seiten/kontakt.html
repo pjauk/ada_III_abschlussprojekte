@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMV| Kontaktieren Sie uns</title>
+  <style>
+    :root {
+      --primary-color: #0e4b85;
+      /* Глибокий синій — технології та менеджмент */
+      --secondary-color: #2e7d32;
+      /* Екологічний зелений — відновлення та природа */
+      --light-bg: #f4f7f6;
+      --text-color: #333333;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--light-bg);
+      color: var(--text-color);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .header-section {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header-section h1 {
+      color: var(--primary-color);
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .header-section p {
+      font-size: 1.1rem;
+      color: #666;
+    }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      padding: 40px;
+    }
+
+    /* Ліва колонка — Інформація */
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .info-item {
+      margin-bottom: 25px;
+    }
+
+    .info-item h3 {
+      color: var(--secondary-color);
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .info-item p {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .social-links a {
+      display: inline-block;
+      margin-right: 15px;
+      color: var(--primary-color);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Права колонка — Форма */
+    .contact-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 1rem;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background-color: var(--secondary-color);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background-color: #215623;
+    }
+
+    span {
+      color: var(--primary-color);
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style-type: none;
+    }
+
+    /* Адаптивність для мобільних */
+    @media (max-width: 768px) {
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header-section">
+      <h1>Kontaktdaten des BMV-Konzerns</h1>
+      <p><span>B</span>asis. <span>М</span>odernisierung. <span>V</span>erteilung. Kontaktieren Sie uns für Beratungen
+        zu ökologischen Lösungen.</p>
+    </div>
+
+    <div class="contact-wrapper">
+
+      <!-- Блок з контактною інформацією -->
+      <div class="contact-info">
+        <div>
+          <div class="info-item">
+            <h3>Hauptsitz</h3>
+            <p>Verbytskyi-Straße,10<br>Lviv, 79013, Ukraine</p>
+          </div>
+
+          <div class="info-item">
+            <h3>Beratung & Vertrieb</h3>
+            <p><strong>Telefonnumer:</strong> +380 (44) 123-45-67</p>
+            <p><strong>E-Mail:</strong> info@bmw-eco.com</p>
+          </div>
+
+          <div class="info-item">
+            <h3>Öffnungszeit</h3>
+            <p>Mo.-Fr.: 09:00 – 18:00</p>
+            <p>Sa.-So.: Geschlossen</p>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <h3>Folgen Sie uns</h3>
+          <a href="#">LinkedIn</a>
+          <a href="#">Facebook</a>
+          <a href="#">YouTube</a>
+        </div>
+        <ul class="language-switch switch-kontakt">
+          <li><a href="../../en/seiten/kontakt.html">🇺🇸</a></li>
+          <li><a href="../../ukr/seiten/kontakt.html">🇺🇦</a></li>
+          <li><a href="kontakt.html">🇦🇹</a></li>
+        </ul>
+      </div>
+      <!-- Форма зворотного зв'язку -->
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Ihr Name / Unternehmen</label>
+        <input type="text" id="name" name="name" placeholder="---------" required>
+
+        <label for="email"></label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+        <label for="subject">Betreff</label>
+        <select id="subject" name="subject">
+          <option value="general">Allgemeine Anfrage</option>
+          <option value="consultation">Beratung zu Energieeinsparung</option>
+          <option value="partnership">Partnerschaft und Kreislaufwirtschaft</option>
+        </select>
+
+        <label for="message">Nachricht</label>
+        <textarea id="message" name="message" rows="5" placeholder="Beschreiben Sie Ihr Anliegen oder Projekt..."
+          required></textarea>
+
+        <button type="submit">Nachricht senden</button>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

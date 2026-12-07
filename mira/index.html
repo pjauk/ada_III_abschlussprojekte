@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--    Einbinden von Google Font Schriftarten hier:-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courgette&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!--    Stylesheet mit HTML verbinden-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallerie.css">
+    <title>Canvas</title>
+    <link rel="icon" href="./bilder1/ß0.png">
+</head>
+
+<body id="main">
+    <header> 
+        <nav class="main-navbar">
+            <img id="logo" src="./bilder1/ß0.png" alt="Blume" />
+            <ul>
+                <li><a href="index.html">Main</a></li>
+                <li><a href="#the-concept">The Concept</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="seiten/kontakt.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="banner">
+            <h1>Canvas</h1>
+            <a href="#gallery" class="start-btn">Werke ansehen</a>
+        </div>
+    </header>
+    <main>
+        <!--    Abschnitte deiner Startseite-->
+        <section id="the-concept" class="the-concept1">
+            <div>
+                <h2>The Concept</h2>
+                <img src="./bilder1/k2.jpg">
+            </div>
+            <p>In diesem Portfolio präsentiere ich eine Auswahl meiner Werke in verschiedenen Techniken wie Bleistift, Acryl und Aquarell – direkt, ungefiltert und handgezeichnet.</p>
+            <p>
+                „Reduziert auf das Wesentliche.“</p>
+                
+        </section>
+        <div id="gallery" class="gallery-container">
+            <div class="heading-container"><h1>Gallery</h1></div>
+            <img src="./bilder1/2.jpg" alt="Foto 1" onclick="openPhoto(this)">
+            <img src="./bilder1/haus.jpg" alt="Foto 1" onclick="openPhoto(this)">
+            <img src="./bilder1/g.jpg" alt="Foto 1" onclick="openPhoto(this)">
+            <img src="./bilder1/3.jpg" alt="Foto 1" onclick="openPhoto(this)">
+        </div>
+    <div id="big-window" onclick="closePhoto()">
+    <img id="big-photo" src="">
+    </div>
+    </main>
+
+
+
+    <p style="text-align: center; font-size: 0.85rem; color: #555; max-width: 650px; margin: -20px auto 50px; padding: 0 20px; font-style: italic;">
+    „Selbst gemalt und gezeichnet – zwei Werke sind Nachzeichnungen bestehender Arbeiten.“
+</p>
+
+
+<div class="contact-box">
+  <h2>Interesse an einer Arbeit?</h2>
+  <a href="seiten/kontakt.html" class="cta-btn">Kontakt aufnehmen</a>
+</div>
+
+<a href="#" class="back-to-top" title="Nach oben">↑</a>
+
+    <footer>
+        <p>Copyright Mira <span id="current-year"></span></p>
+        <nav class="footer-navbar">
+            <ul>
+                <li><a href="seiten/impressum.html">Impressum</a></li>
+                <li><a href="#">Datenschutz</a></li>
+            </ul>
+        </nav>
+    </footer>
+    
+    <script src="index.js"></script>
+    <script>
+    function openPhoto(photo) {
+    document.getElementById("big-photo").src = photo.src;
+    document.getElementById("big-window").style.display = "flex";
+    }
+
+    function closePhoto() {
+    document.getElementById("big-window").style.display = "none";
+    }
+</script>
+</body>
+
+</html>

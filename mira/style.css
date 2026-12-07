@@ -1,0 +1,465 @@
+/* 
+   :root ist das oberste Element im Dokument.
+   Hier werden sogenannte CSS-Variablen (Custom Properties) definiert,
+   die später im Code mit var(--name) wiederverwendet werden können.
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+.start-btn:hover {
+    background: #2c2c2c;
+    color: white;
+}
+
+
+#the-concept {
+    font-family: 'Courgette', sans-serif; 
+    font-style: normal; 
+    text-align: left; 
+}
+
+
+
+:root {
+    /* Schriftart für Fließtext */
+    --text-schriftart: Inter;
+
+    /* Schriftart für Überschriften */
+    --ueberschriften: Inter;
+
+    /* Hauptfarbe für Elemente oder Überschriften */
+    --haupt-farbe: #302825;
+
+    /* Hintergrundfarbe der Seite */
+    --hintergrund-farbe: #f9f4f5ef;
+
+    /* Standard-Schriftfarbe */
+    --schrift-farbe: #020202;
+
+    /* Zweitfarbe (z. B. für Akzente oder Hover-Effekte) */
+    --zweit-farbe: #a09393;
+
+    /* Dritte Farbe für zusätzliche Akzente */
+    --dritt-farbe: #b09679;
+}
+
+/* Setzt alle Abstände und Box-Modelleinstellungen auf Standardwerte zurück */
+* {
+    /* Entfernt Außenabstand */
+    margin: 0;
+
+    /* Entfernt Innenabstand */
+    padding: 0;
+
+    /* Rechnet Border und Padding in die Gesamtgröße ein */
+    box-sizing: border-box;
+}
+
+
+
+
+/* Allgemeines Styling für den Seiteninhalt */
+body {
+    /* Verwendet die definierte Schriftart aus den Variablen */
+    font-family: var(--text-schriftart), sans-serif;
+
+    /* Normale Schriftstärke */
+    font-weight: normal;
+
+    /* Setzt die Hintergrundfarbe mithilfe der Variable */
+    background-color: var(--hintergrund-farbe);
+    background-image: url("bilder1/li1_blur.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Это зафиксирует фон при скролле, будет очень стильно! */
+}
+
+
+/* Gemeinsames Styling für alle Überschriften (h1–h6) */
+h1, h2, h3, h4, h5, h6 {
+    /* Verwendet spezielle Überschriftenschriftart */
+    font-family: var(--ueberschriften), sans-serif;
+
+    /* Textfarbe der Überschriften */
+    color: var(--haupt-farbe);
+
+    /* Abstand nach unten, damit Überschrift nicht zu dicht am Text klebt */
+    margin-bottom: 3%;
+
+    /* Leichter Abstand von der linken Seite */
+    margin-left:10px;
+}
+
+/* Haupt-Navigationsleiste am oberen Rand der Seite */
+.main-navbar {
+    background-color: rgba(218, 203, 203, 0.326);
+    align-items: center;
+    /* Nutzt Flexbox, um Elemente nebeneinander anzuordnen */
+    display: flex;
+
+    /* Platzierung: Abstand zwischen linkem und rechtem Bereich (z. B. Logo und Menü) */
+    justify-content: space-between;
+
+    /* Außenabstand rundherum */
+    margin: 1%;
+
+    /* Innenabstände links und rechts */
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+/* Styling für die ungeordnete Liste im Navigationsbereich */
+.main-navbar ul {
+    /* Elemente nebeneinander anordnen */
+    display: flex;
+
+    /* Abstand zwischen den Menüelementen */
+    gap: 1rem;
+
+    /* Gleiche Abstände zwischen Elementen */
+    justify-content: space-between;
+
+    /* Vertikal zentrieren */
+    align-items: center;
+
+    /* Keine Punkte oder Striche bei der Liste */
+    list-style: none;
+
+    /* Erlaubt Umbruch, wenn nicht genug Platz ist */
+    flex-wrap: wrap;
+}
+
+/* Allgemeines Styling für Links */
+a {
+    /* Entfernt die Standard-Unterstreichung */
+    text-decoration: none;
+}
+
+/* Links in der Hauptnavigation */
+.main-navbar a {
+    /* Schriftfarbe entsprechend der Variable */
+    color: var(--schrift-farbe);
+}
+
+/* Hover-Zustand für Navigationslinks */
+.main-navbar a:hover {
+    /* Fügt eine farbige Unterstreichung beim Darüberfahren hinzu */
+    text-decoration: underline var(--zweit-farbe) 2px;
+}
+
+/* Logo in der Navigation */
+#logo {
+    /* Maximale Breite des Logos */
+    max-width: 80px;
+}
+
+/* Großer Banner-Bereich mit Hintergrundbild */
+.banner {
+    /* Mindesthöhe des Banners */
+    min-height: 450px;
+
+    /* Setzt das Hintergrundbild */
+    background-image: url("bilder1/li2.jpg");
+
+    /* Bild soll den gesamten Bereich ausfüllen */
+    background-size: cover;
+
+    /* Bild wird zentriert dargestellt */
+    background-position: center;
+
+    /* Verhindert, dass das Bild sich wiederholt */
+    background-repeat: no-repeat;
+
+    /* Inhalt wird per Flexbox zentriert */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0 1px 15px rgba(251, 244, 242, 0.829);
+
+}
+    
+
+
+/* Allgemeines Styling für Inhaltsbereiche (Sections) */
+section {
+    /* Außenabstand um die Section herum */
+    margin: 2%;
+
+    /* Innenabstand im Bereich */
+    padding: 3%;
+
+    /* Flexbox zur Anordnung der Inhalte */
+    display: flex;
+
+    /* Zentriert horizontal und vertikal */
+    justify-content: center;
+    align-items: center;
+
+    /* Abstand zwischen den Elementen */
+    gap: 2rem;
+
+    /* Inhalte umbrechen, wenn kein Platz mehr ist */
+    flex-wrap: wrap;
+}
+
+/* Absatztexte in Sections */
+section p {
+    /* Maximale Breite von 50% – damit der Text nicht zu breit ist */
+    max-width: 50%;
+
+    /* Text wird zentriert dargestellt */
+    text-align: center;
+}
+
+/* Variante einer Section mit anderer Hintergrundfarbe */
+.switch-bg-color {
+    /* Nutzt die zweite Akzentfarbe als Hintergrund */
+    /* Entfernt den Außenabstand */
+    margin: 0;
+}
+
+/* Klasse für eine vertikale (Spalten-)Anordnung mit Flexbox */
+.flex-column {
+    /* Richtet die Flex-Elemente von oben nach unten aus */
+    flex-direction: column;
+
+    /* Zentriert horizontal und vertikal */
+    justify-content: center;
+    align-items: center;
+
+    /* Kein Abstand zwischen den Elementen */
+    gap: 0;
+}
+
+/* Allgemeines Styling für Bilder */
+img {
+    /* Bilder dürfen maximal 300 px breit sein */
+    max-width: 260px;
+}
+
+/* Fußzeile der Seite */
+footer {
+    /* Hintergrundfarbe in Hauptfarbe */
+    background-color: var(--haupt-farbe);
+
+    /* Innenabstand */
+    padding: 2%;
+
+    /* Flexbox für horizontale Anordnung */
+    display: flex;
+
+    /* Platz zwischen Text und Navigation */
+    justify-content: space-between;
+
+    /* Vertikale Zentrierung */
+    align-items: center;
+
+    /* Textfarbe weiß */
+    color: #fffbfb;
+
+    /* Mindesthöhe der Fußzeile */
+    min-height: 15vh;
+}
+
+/* Navigation im Footer */
+.footer-navbar ul {
+    /* Elemente nebeneinander anzeigen */
+    display: flex;
+
+    /* Abstand zwischen den Links */
+    gap: 1rem;
+
+    /* Entfernt die Aufzählungszeichen */
+    list-style: none;
+}
+
+/* Footer-Links */
+.footer-navbar a {
+    /* Weiße Schriftfarbe */
+    color: white;
+}
+
+/* Hover-Effekt für Footer-Links */
+.footer-navbar a:hover {
+    /* Unterstreichung mit Akzentfarbe */
+    text-decoration: underline var(--zweit-farbe) 3px;
+}
+
+/* Media Query: Regeln für kleine Bildschirme (max. 500px) */
+@media screen and (max-width: 500px) {
+
+    body {
+        background-image: url(bilder1/li111.jpg);
+    }
+
+    /* Paragraphen dürfen auf kleinen Bildschirmen fast die ganze Breite nutzen */
+    section p {
+        max-width: 98%;
+    }
+
+    /* Zusätzliche Abstände zwischen den Sections auf kleinen Geräten */
+    section {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Anpassung des Bereichs mit anderer Hintergrundfarbe */
+    .switch-bg-color {
+        /* Etwas mehr Innenabstand für kleinere Geräte */
+        padding: 2rem;
+    }
+
+    /* Footer-Layout wird auf kleinen Geräten untereinander angezeigt */
+    footer {
+        /* Elemente untereinander statt nebeneinander */
+        flex-direction: column-reverse;
+
+        /* Zentriert alle Inhalte */
+        justify-content: center;
+
+        /* Fügt Abstand zwischen den Elementen hinzu */
+        gap: 1rem;
+    }
+}
+
+
+
+
+.contact-card {
+  background-color:  rgba(247, 241, 241, 0.701);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.contact-links {
+  margin-top: 25px;
+  line-height: 2;
+}
+
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner h1 {
+    margin: 0 0 8px 0; /* Убираем лишний отступ снизу и сбоку */
+}
+
+.start-btn {
+    margin: 0;         /* Убираем лишние внешние отступы */
+    padding: 3px 14px;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    background: transparent;
+    border: 1px solid rgba(44, 44, 44, 0.45);
+    color: #2c2c2c;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+
+@media screen and (max-width: 500px) {
+    .contact-card {
+        margin-top: 90px !important;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 92%;
+        margin: 0 1rem;
+        margin-bottom: 2.4rem;
+        padding: 25px 20px;
+    }
+.Impressum {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 92%;
+        margin: 0 1rem;
+        margin-bottom: 2.4rem;
+        padding: 0;
+    }
+    
+}
+@media screen and (max-width: 500px) {
+  body {
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  footer {
+    margin-top: auto !important;
+    position: relative !important;
+  }
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 120px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #444;
+    border: 1px solid #d0d0d0;
+    text-decoration: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 4px 10px rgba(203, 203, 203, 0.347);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px);
+    background-color: #555;
+    color: #fff;
+}
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 500px;
+  margin: 10px auto 50px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.contact-form button {
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

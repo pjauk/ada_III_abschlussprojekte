@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EEAECA;
+    background: linear-gradient(#efd5ff 0%, #636ce7 100%);
+    font-family: Quicksand;
+    overflow-x: hidden;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: space-around;
+    padding: 20px;
+}
+
+#ada-3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+#logo {
+    font-family: Emilys Candy;
+    font-size: 30px;
+    color: rgb(207, 23, 115);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin-right: 16px;
+    font-weight: 600;
+}
+
+#logo-link {
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(207, 23, 115);
+    text-decoration: underline;
+}
+
+#header-bild{
+    background-image: url(hintergrund.jpg);
+    /* 100vw sind 100% der Bildschirmbreite */
+    width: 100vw;
+    /* 100vw sind 100% der Bildschirmhöhe */
+    height: 60vh;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+}
+
+#header-bild h1 {
+    color: rgb(103, 0, 124);
+}
+
+#main-ueber-mich {
+    margin-top: 0;
+    margin-bottom: 0,
+}
+
+main {
+    display: flex;
+    /* alles untereinander */
+    flex-direction: column;
+    /* horizontal */
+    justify-content: center;
+    /* vertikal */
+    align-items: center;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: rgb(103, 0, 124);
+
+}
+
+ol {
+    margin: auto 10px;
+}
+
+ol li {
+    margin-bottom: 30px;
+}
+
+
+main a {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(207, 23, 115);
+}
+
+img {
+    /* Abstand nach unten */
+    margin-bottom: 30px;
+    width: 400px;
+}
+
+#ueber-mich, #hobbies {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    padding: 30px;
+    /* flex-wrap: wrap; */
+}
+
+#hobbies {
+    background-color: white;
+    /* dreht die Reihenfolge um */
+    flex-direction: row-reverse;
+    width: 100vw;
+}
+
+#gallerie div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#gallerie img {
+    width: 48%;
+}
+
+video {
+    margin-right: 50px;
+}
+
+#ueber-mich img {
+    width: 250px;
+    border-radius: 50%;
+    margin-left: 10px;
+    margin-bottom: 0;
+}
+
+footer p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: rgb(131, 171, 217);
+    /* Mindesthöhe */
+    min-height: 80px;
+    /* alles in einer Zeile */
+    display: flex;
+    /* horizontal */
+    justify-content: center;
+    /* vertikal */
+    align-items: center;
+    margin-top: 2rem;
+}
+.overview-page {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.overview-page a{
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.overview-page h2 {
+    color: rgb(74, 8, 49);
+    margin-top: 0;
+    background-color: white;
+    padding: 0.5rem;
+}
+
+.overview-page div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    min-width: 390px;
+    min-height: 300px;
+}
+#humaira {
+    background-image: url(bilder/sambosa6.jpeg);
+}
+
+#mira {
+    background-image: url(mira/bilder1/3.jpg);
+    background-position: center bottom;
+}
+
+#mariana {
+    background-image: url(bilder/mariana.jpg);
+    background-position: center center;
+}
+
+#sabine {
+    background-image: url(bilder/baum_des_lebens.png);
+}
+
+#zeyne {
+    background-image: url(bilder/zeyne.jpg);
+}
+
+#svitlana {
+    background-image: url(bilder/svitlana.jpg);
+}
+
+.all-websites {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    width: 60vw;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 420px) {
+    .all-websites {
+        gap: 0.2rem;
+        margin-left: 0.1rem;
+        margin-right: 0.1rem;
+    }
+}

@@ -1,0 +1,145 @@
+
+
+main {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* 1. Настройки сетки для всей галереи */
+.gallery-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    /* width: 80%; */
+    max-width: 700px;
+    margin: 0 auto;
+    margin-bottom: 2.5rem;
+    padding: 40px 0;
+    justify-items: center;
+}
+
+/* 2. Настройки картинок + делаем их стильно чёрно-белыми (серыми) */
+.gallery-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    
+    /* Делает картинку серой на 50% */
+    filter: grayscale(50%); 
+    
+    /* Чтобы переход от серого к цветному был мягким */
+    transition: filter 0.3s ease; 
+    display: block;
+
+    
+}
+
+/* 3. Когда наводим мышку — картинка возвращает свой цвет */
+.gallery-container img:hover {
+    filter: grayscale(0%); 
+    transform: translateY(-12px);
+}
+
+.heading-container {
+    grid-column: 1/-1;
+}
+
+.the-concept1 {
+    background-color: rgba(247, 241, 241, 0.71);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+
+
+
+.gallery-container {
+    background-color:  rgba(247, 241, 241, 0.71);
+    padding: 30px;
+    border-radius: 20px;
+    margin: 40px auto 100px auto;
+}
+
+.heading-container h1 {
+    text-align: center;
+    
+}
+
+@media screen and (max-width: 500px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 92%;
+        margin: 0 1rem;
+        margin-bottom: 2.4rem;
+        padding: 0;
+    }
+
+    .the-concept1 {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+}
+
+
+
+
+#big-window {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+#big-photo {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 15px;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+    margin: -30px auto 40px;
+
+}
+
+.contact-box h2 {
+  font-size: 1.35rem;
+  margin: 0 0 15px 0;
+  font-weight: 500;
+  color: #2c2c2c;
+}
+
+.cta-btn {
+  padding: 7px 20px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  background: transparent;
+  border: 1px solid rgba(44, 44, 44, 0.45);
+  color: #2c2c2c;
+  text-decoration: none;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: rgba(44, 44, 44, 0.08);
+  transform: translateY(-2px);
+}
+
+
+

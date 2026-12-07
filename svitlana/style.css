@@ -1,0 +1,483 @@
+/* Globale Stile & Farben basierend auf dem Bild */
+:root {
+    --bg-cream: #F9F6F0;
+    --dark-espresso: #1A1512;
+    --accent-gold: #C5A880;
+    --text-muted: #665E57;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--dark-espresso);
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: transparent;
+    border-bottom: 1px solid rgba(26, 21, 18, 0.1);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    font-weight: 300;
+    color: var(--text-muted);
+    margin-left: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-espresso);
+    margin: 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a.active, nav a:hover {
+    color: var(--accent-gold);
+}
+
+.btn-table {
+    background-color: var(--dark-espresso);
+    color: var(--white);
+    padding: 10px 24px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Hero Bereich */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 8%;
+    background-image: linear-gradient(to right, rgba(249,246,240,0.95) 30%, rgba(249,246,240,0.3)), 
+                      url('1.jpg'); /* Главный фон кофейни */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+.hero p {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.btn-dark {
+    background-color: var(--dark-espresso);
+    color: var(--white);
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 500;
+}
+
+.btn-play {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 40px;
+    border-top: 1px solid rgba(26, 21, 18, 0.1);
+    padding-top: 25px;
+}
+
+.stat-item h3 {
+    font-size: 24px;
+}
+
+.stat-item p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 8%;
+    background-color: #F3ECE3;
+}
+
+.feat-box {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Menü Sektion */
+.menu-section {
+    padding: 60px 8%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.section-header .sub {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    font-weight: bold;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    margin-top: 5px;
+}
+
+.header-text {
+    max-width: 450px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.menu-card {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.img-placeholder {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body .cat {
+    font-size: 11px;
+    color: var(--accent-gold);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card-body h3 {
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+.card-body .desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.btn-add {
+    background: var(--dark-espresso);
+    color: var(--white);
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Kontakt Formular */
+.contact-section {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.contact-section h2 { font-size: 36px; margin-bottom: 10px;}
+
+.contact-form {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(26, 21, 18, 0.2);
+    background-color: var(--white);
+    border-radius: 6px;
+}
+
+/* ОСНОВНЫЕ СТИЛИ ПОДВАЛА / FOOTER HAUPTSTILE */
+.site-footer {
+  background-color: #262930; /* Глубокий тёмно-графитовый цвет / Dunkles Anthrazit */
+  color: #e8e3dc; /* Тёплый кремовый текст / Warmer Cremeton */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  padding: 60px 5% 25px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(232, 227, 220, 0.15);
+}
+
+/* Логотип в подвале / Footer-Logo */
+.footer-logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.footer-logo span {
+  font-weight: 300;
+  color: #c8a97e; /* Кофейно-золотистый акцент / Kaffee-Gold-Akzent */
+}
+
+.footer-tagline {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #c8a97e;
+  margin-bottom: 15px;
+}
+
+.footer-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #b5b0a8;
+  margin-bottom: 15px;
+}
+
+/* Заголовки колонок / Spaltenüberschriften */
+.footer-heading {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+/* Списки ссылок и контактов / Listen für Links & Kontakt */
+.footer-links,
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #b5b0a8;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: #e8e3dc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #c8a97e;
+}
+
+/* Кнопки соцсетей / Social-Media-Buttons */
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-socials a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid rgba(232, 227, 220, 0.3);
+  border-radius: 6px;
+  color: #e8e3dc;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background-color: #c8a97e;
+  border-color: #c8a97e;
+  color: #262930;
+  font-weight: 600;
+}
+
+/* Форма подписки / Newsletter-Formular */
+.newsletter-form {
+  display: flex;
+  background-color: #32363f;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(232, 227, 220, 0.2);
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.newsletter-form input::placeholder {
+  color: #8f949e;
+}
+
+.newsletter-form button {
+  padding: 0 18px;
+  background-color: #e8e3dc;
+  color: #262930;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #c8a97e;
+}
+
+.newsletter-message {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #c8a97e;
+  min-height: 18px;
+}
+
+/* Нижняя строка / Untere Zeile */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #8f949e;
+}
+/* Styling für den Warenkorb-Button */
+.btn-cart {
+    background: #1e1e1c;
+    color: #eee6e6;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Warenkorb Overlay-Hintergrund */
+.cart-modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 1000;
+}
+
+/* Das Warenkorb-Fenster selbst */
+.cart-content {
+    background: #fff; color: #333;
+    padding: 30px; border-radius: 25px; width: 500px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.cart-content h3 { margin-top: 0; border-bottom: 2px solid #dfb76c; padding-bottom: 10px; }
+.cart-content ul { list-style: none; padding: 0; max-height: 200px; overflow-y: auto; }
+.cart-content li { padding: 8px 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; }
+.cart-total { font-weight: bold; font-size: 1.2rem; margin: 20px 0; text-align: right; }
+.cart-actions { display: flex; justify-content: space-between; }
+.cart-actions button { padding: 10px 20px; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; }
+.btn-pay-now { background: #28a745; color: white; border: none !important; font-weight: bold; }

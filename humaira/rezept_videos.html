@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--    Einbinden von Google Font Schriftarten hier:-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Momo+Trust+Sans:wght@200..800&display=swap"
+        rel="stylesheet">
+    <!--    Stylesheet mit HTML verbinden-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./bilder/samosa-logo.png">
+    <title>Aghan Sambosa</title>
+</head>
+
+<body>
+    <header>
+        <nav class="main-navbar">
+            <img id="logo" src="./bilder/samosa-logo.png" alt="sambosa" />
+            <ul>
+                <li><a href="index.html">Sambosa mit Kartoffeln</a></li>
+                <li><a href="rezept2.html">Sambosa mit Fleisch</a></li>
+                <li><a href="rezept3.html">Saucen</a></li>
+                <li><a href="rezept3.html">Rezeptvideos</a></li>
+            </ul>
+        </nav>
+        <div class="banner banner-4">
+            <h1>📹 Videos 📹 </h1>
+        </div>
+    </header>
+    <main>
+        <section class="switch-bg-color flex-column">
+            <h2>Videogallerie</h2>
+            <div>
+                <div class="row">
+                    <video class="video" controls src="./videos/kartoffel_sambosa.mp4"></video>
+                    <video class="video" controls src="./videos/fleisch-2-sambosa.mp4"></video>
+                </div>
+                <div class="row">
+                    <!-- https://www.youtube.com/shorts/CYflzPIxSUw -->
+                    <iframe class="video" src="https://www.youtube.com/embed/kyJRA8OkUGA?si=jV1M7LS59sNdXSbG"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                    <iframe id="video2" class="video" src="https://www.youtube.com/embed/CYflzPIxSUw"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright @Afghan Sambosa<span id="current-year"></span></p>
+        <nav class="footer-navbar">
+            <ul>
+                <li><a href="impressum.html">Impressum</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>

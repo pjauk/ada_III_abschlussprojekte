@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> | Mehr als nur Kaffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">HARTH<span>COFFEE</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menü</a>
+            <a href="contact.html">Kontakt</a>
+        </nav>
+        <button class="btn-table" onclick="openModal()">Tisch reservieren</button>
+    </header>
+
+    <!-- Hero Bereich -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tagline">SPEZIALITÄTEN-KAFFEE • EIN WÄRMERES MORGEN</span>
+            <h1>Mehr als nur Kaffee.</h1>
+            <p>Sorgfältig ausgewählte Bohnen, saisonale Aromen und ein gemütlicher Raum zum Entschleunigen.</p>
+            
+            <div class="hero-btns">
+                <a href="menu.html" class="btn-dark">Unser Menü</a>
+                <button class="btn-play" onclick="playVideo()"><span>▶</span> Unsere Story</button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item"><h3>10K+</h3><p>Glückliche Kunden</p></div>
+                <div class="stat-item"><h3>4.8 ★</h3><p>Bewertung</p></div>
+                <div class="stat-item"><h3>3</h3><p>Standorte</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ САЙТА / FOOTER -->
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <!-- Колонка 1: Бренд и описание / Spalte 1: Marke & Beschreibung -->
+    <div class="footer-col">
+      <div class="footer-logo">HARTH <span>COFFEE</span></div>
+      <p class="footer-tagline">Specialty Harth Coffee &bull; Roasters</p>
+      <p class="footer-desc">
+        Frisch gerösteter Kaffee, mit Leidenschaft zubereitet. Besuchen Sie uns für unvergessliche Kaffeemomente.
+      </p>
+    </div>
+
+    <!-- Колонка 2: Навигация / Spalte 2: Navigation -->
+    <div class="footer-col">
+      <h4 class="footer-heading">Navigation</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menü</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#reservieren">Tisch reservieren</a></li>
+      </ul>
+    </div>
+
+    <!-- Колонка 3: Контакты и соцсети / Spalte 3: Kontakt & Social Media -->
+    <div class="footer-col">
+      <h4 class="footer-heading">Kontakt &amp; Connect</h4>
+      <ul class="footer-contact">
+        <li><strong>Telefon:</strong> <a href="tel:+436647829410">+43 664 782 94 10</a></li>
+        <li><strong>E-Mail:</strong> <a href="mailto:office@harthcoffee.at">office@harthcoffee.at</a></li>
+        <li><strong>Adresse:</strong> Rathausplatz 4, 4810 Gmunden</li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook">Facebook</a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+
+    <!-- Колонка 4: Подписка на рассылку / Spalte 4: Newsletter -->
+    <div class="footer-col">
+      <h4 class="footer-heading">Newsletter abonnieren</h4>
+      <p class="footer-desc">Erhalten Sie Neuigkeiten zu saisonalen Sorten und Angeboten.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Deine E-Mail-Adresse" required>
+        <button type="submit" aria-label="Abonnieren">&rarr;</button>
+      </form>
+      <p class="newsletter-message" id="newsletterMessage"></p>
+    </div>
+
+  </div>
+
+  <!-- Нижняя полоса с копирайтом / Untere Copyright-Leiste -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 HARTH COFFEE. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

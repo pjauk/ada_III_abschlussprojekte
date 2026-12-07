@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--    Einbinden von Google Font Schriftarten hier:-->
+    <link href="https://fonts.googleapis.com/css2?family=Courgette&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--    Stylesheet mit HTML verbinden-->
+    <link rel="stylesheet" href="../style.css">
+    <title>Contact</title>
+    <link rel="icon" href="../bilder1/ß0.png">
+</head>
+<body>
+<header>
+    
+    <nav class="main-navbar">
+        <img id="logo" src="../bilder1/ß0.png" alt="Blume"/>
+        <ul>
+            <li><a href="../index.html">Main</a></li>
+            <li><a href="../index.html#the-concept">The Concept</a></li>
+            <li><a href="../index.html#gallery">Gallery</a></li>
+            <li><a href="kontakt.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+<div  class="contact-card"> 
+    <h1>Kontakt <img src="../bilder/phone.png" alt=""></h1>
+    <!--Kontaktformular hier-->
+    <form></form>
+    <!--Google Maps Karte?-->
+    <p></p>
+    <p>Interesse an einer meiner Arbeiten oder einer persönlichen Anfrage? Schreib mir gerne direkt eine E-Mail</p>
+    
+    <table class="contact-table" style="margin: 20px auto; text-align: left;"</table>
+  <tr>
+    <th>Name:</th>
+    <td>Miranda Knysh</td>
+  </tr>
+  <tr>
+    <th>E-Mail:</th>
+    <td>knismiranda@gmail.com</td>
+  </tr>
+</table>
+</main> 
+
+<form class="contact-form" onsubmit="event.preventDefault(); alert('Danke für deine Nachricht!');">
+  <input type="text" placeholder="Dein Name" required>
+  <input type="email" placeholder="Deine E-Mail" required>
+  <textarea rows="3" placeholder="Deine Nachricht..." required></textarea>
+  <button type="submit">Nachricht senden</button>
+</form>
+
+<footer>
+    <p>Copyright Mira <span id="current-year"></span></p>
+    <nav class="footer-navbar">
+        <ul>
+            <li><a href="./impressum.html">Impressum</a></li>
+            <li><a href="#">Datenschutz</a></li>
+        </ul>
+    </nav>
+</footer>
+<script src="../index.js"></script>
+</body>
+</html>

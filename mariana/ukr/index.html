@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Підключення шрифтів Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Momo+Trust+Sans:wght@200..800&display=swap"
+        rel="stylesheet">
+    <!-- Підключення таблиці стилів CSS -->
+    <link rel="stylesheet" href="../style.css">
+    <title>Корпорація BMV — Головна</title>
+</head>
+
+<body>
+    <header>
+        <nav class="main-navbar">
+            <img id="logo" src="../bilder/logo.png" alt="BMV Logo" />
+
+            <div class="logo">
+                <span class="corp-prefix">Корпорація</span>
+                <span class="brand-name">BMV</span>
+            </div>
+            <div>
+                <ul class="language-switch">
+                    <li><a href="../de/index.html">🇦🇹</a></li>
+                    <li><a href="index.html">🇺🇦</a></li>
+                    <li><a href="../en/index.html">🇺🇸</a></li>
+                </ul>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="./seiten/ueber-uns.html">Про нас</a></li>
+                    <li><a href="./seiten/kontakt.html">Контакти</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Секція з фоновим відео -->
+        <section class="video-section">
+            <div class="background-video-container">
+                <video autoplay muted playsinline loop preload="auto">
+                    <source src="../video.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відео.
+                </video>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- Короткий вітальний блок на головній сторінці -->
+        <section>
+            <div>
+                <h2>Екосистема майбутнього</h2>
+                <img src="../bilder/bild1.svg" alt="GreenTech Ілюстрація">
+            </div>
+            <p>
+                Ми створюємо нову екосистему для відновлюваної енергетики та агросектору, об'єднуючи технології
+                GreenTech для екологічної стійкості.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Корпорація BMV. Всі права захищені. <span id="current-year"></span></p>
+        <nav class="footer-navbar">
+            <ul>
+                <li><a href="./seiten/impressum.html">Вихідні дані (Impressum)</a></li>
+                <li><a href="#">Конфіденційність</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="../index.js"></script>
+</body>
+
+</html>
